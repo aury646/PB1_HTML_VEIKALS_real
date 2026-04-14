@@ -1,0 +1,177 @@
+* {
+    padding: 5px;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('./fontssss/Inter-Regular.woff2') format('woff2');
+
+  font-style: normal;
+}
+
+body {
+    background-color:  #E6E8E6;
+    font-family: 'Inter';
+}
+
+.storeheader {
+    display: flex;
+    justify-content: space-between;
+    border: 5px;
+
+    border-style:solid;
+    border-radius: 5px;
+    border-color: #191919;
+    background-color: #191919;
+    font-family: 'Inter';
+}
+
+#logoimg {
+    width: 157.5px;
+    height: -50%;
+    margin-left: 50px;
+    
+}
+
+
+
+.headerbuttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 50px;
+}
+
+a {
+    color: #E6E8E6;
+    font-family: 'Inter';
+    text-decoration: none;
+}
+
+
+#homebutton {
+    color: #BB7E8C;
+    transition: transform 0.2s;
+    margin-right: 20px;
+}
+
+#homebutton:hover {
+    transform: scale(1.2);
+}
+
+#storebutton {
+    color: #BB7E8C;
+    transition: transform 0.2s ;
+}
+
+#storebutton:hover {
+    transform: scale(1.2);
+}
+
+h1 {
+    color: #E6E8E6;
+    font-size: large;
+}
+
+h2 {
+    color: #E6E8E6;
+    
+}
+
+h3 {
+    color: #E6E8E6;
+}
+
+
+.items {
+    display: flex;
+    flex-direction: column;
+    border: solid;
+    border-color: #191919;
+    border-radius: 5px;
+    background-color: #191919;
+    margin-top: 20px;
+
+}
+
+.filterfunctions {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.searchbar {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+#searchicon {
+    background-color: #E6E8E6;
+    width: 20px;
+    height: 20px;
+
+}
+
+#searchbarreal {
+    width: 400px;
+    height: 20px;
+}
+
+#filter {
+    margin-right: 20px;
+    border: solid;
+    border-color: #E6E8E6;
+    border-width: 1px;
+}
+
+.products {
+    display: flex;
+    flex-direction: row;
+}
+
+.product {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+}
+
+#nnshirt1 {
+    width: 50%;
+    height: 100%;
+    transition: transform 0.2s ;
+}
+
+#nnshirt1:hover {
+    transform: scale(1.2);
+}
+
+
+.producttext {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+footer {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: #191919;
+    margin-top: 20px;
+    border: solid;
+    border-color: #191919;
+    border-radius: 5px;
+}
+
+#oldprice {
+    text-decoration: line-through;
+}
+
+#ocs2 {
+    margin-right: 10px;
+}
